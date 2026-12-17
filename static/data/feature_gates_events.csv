@@ -1,4 +1,5 @@
 sha,date,event,feature,line
+6f1bd06fbf20242f33296834ef24f058ecd8f64a,2026-12-11,removed,PodObservedGenerationTracking,"-	PodObservedGenerationTracking featuregate.Feature = "PodObservedGenerationTracking""
 def41e2fcb754a4b52fe28c895a490e4eb051672,2026-10-08,added,NodeMemoryReservationPolicy,"+	NodeMemoryReservationPolicy featuregate.Feature = "NodeMemoryReservationPolicy""
 47a43cc5400bb10aa95b762fde5958b82e2e53e7,2026-11-20,added,PerPodPIDLimit,"+	PerPodPIDLimit featuregate.Feature = "PerPodPIDLimit""
 aa3d5a47b74594c82681bf763541577defafdefd,2026-11-01,added,CgroupNamespacesSupport,"+	CgroupNamespacesSupport featuregate.Feature = "CgroupNamespacesSupport""
